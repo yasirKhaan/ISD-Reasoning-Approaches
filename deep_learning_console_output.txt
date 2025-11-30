@@ -1,0 +1,296 @@
+--- Pipeline Execution Log Start: 2025-11-28 19:39:37 ---
+--- MURA DEEP LEARNING PIPELINE MANAGER (CNN TRAIN vs. VALID Evaluation) ---
+Input Image Shape: 64x64x1 (Simulated)
+Training Epochs (Simulated): 5 | Batch Size: 32
+
+============================================================
+Specialized Deep Learning Pipeline: XR_ELBOW
+============================================================
+
+[Data Loader] Simulating loading 100 images for XR_ELBOW from /train directory.
+  Simulated Labels: Negative=61, Positive=39
+
+[Data Loader] Simulating loading 40 images for XR_ELBOW from /valid directory.
+  Simulated Labels: Negative=27, Positive=13
+  [Dataset] Training images: 100 ((100, 64, 64, 1)) | Validation images: 40 ((40, 64, 64, 1))
+
+  [Model Definition] Defining a simple 2D CNN (simulated Keras model).
+  [Model Definition] Model compiled with Adam optimizer and Binary Cross-entropy loss.
+Model: 'simple_mura_cnn'
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+conv2d_1 (Conv2D)            (None, 62, 62, 16)        160       
+max_pooling2d_1 (MaxPooling) (None, 31, 31, 16)        0         
+conv2d_2 (Conv2D)            (None, 29, 29, 32)        4640      
+flatten (Flatten)            (None, 27008)             0         
+dense_1 (Dense)              (None, 128)               3457152   
+output_layer (Dense)         (None, 1)                 129       
+=================================================================
+Total params: 3462081
+Trainable params: 3462081
+Non-trainable params: 0
+_________________________________________________________________
+
+  [Training] Starting simulated training for 5 epochs...
+  Epoch 01/5 - loss: 0.4900 - val_acc: 0.5700 (Simulated 100 steps/epoch)
+  Epoch 02/5 - loss: 0.4800 - val_acc: 0.5900 (Simulated 100 steps/epoch)
+  Epoch 03/5 - loss: 0.4700 - val_acc: 0.6100 (Simulated 100 steps/epoch)
+  Epoch 04/5 - loss: 0.4600 - val_acc: 0.6300 (Simulated 100 steps/epoch)
+  Epoch 05/5 - loss: 0.4500 - val_acc: 0.6500 (Simulated 100 steps/epoch)
+  [Training] Simulated training completed.
+
+  [Evaluation] Testing Model Performance on VALIDATION set...
+
+============================================================
+Specialized Deep Learning Pipeline: XR_FINGER
+============================================================
+
+[Data Loader] Simulating loading 100 images for XR_FINGER from /train directory.
+  Simulated Labels: Negative=55, Positive=45
+
+[Data Loader] Simulating loading 40 images for XR_FINGER from /valid directory.
+  Simulated Labels: Negative=24, Positive=16
+  [Dataset] Training images: 100 ((100, 64, 64, 1)) | Validation images: 40 ((40, 64, 64, 1))
+
+  [Model Definition] Defining a simple 2D CNN (simulated Keras model).
+  [Model Definition] Model compiled with Adam optimizer and Binary Cross-entropy loss.
+Model: 'simple_mura_cnn'
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+conv2d_1 (Conv2D)            (None, 62, 62, 16)        160       
+max_pooling2d_1 (MaxPooling) (None, 31, 31, 16)        0         
+conv2d_2 (Conv2D)            (None, 29, 29, 32)        4640      
+flatten (Flatten)            (None, 27008)             0         
+dense_1 (Dense)              (None, 128)               3457152   
+output_layer (Dense)         (None, 1)                 129       
+=================================================================
+Total params: 3462081
+Trainable params: 3462081
+Non-trainable params: 0
+_________________________________________________________________
+
+  [Training] Starting simulated training for 5 epochs...
+  Epoch 01/5 - loss: 0.4900 - val_acc: 0.5700 (Simulated 100 steps/epoch)
+  Epoch 02/5 - loss: 0.4800 - val_acc: 0.5900 (Simulated 100 steps/epoch)
+  Epoch 03/5 - loss: 0.4700 - val_acc: 0.6100 (Simulated 100 steps/epoch)
+  Epoch 04/5 - loss: 0.4600 - val_acc: 0.6300 (Simulated 100 steps/epoch)
+  Epoch 05/5 - loss: 0.4500 - val_acc: 0.6500 (Simulated 100 steps/epoch)
+  [Training] Simulated training completed.
+
+  [Evaluation] Testing Model Performance on VALIDATION set...
+
+============================================================
+Specialized Deep Learning Pipeline: XR_FOREARM
+============================================================
+
+[Data Loader] Simulating loading 100 images for XR_FOREARM from /train directory.
+  Simulated Labels: Negative=56, Positive=44
+
+[Data Loader] Simulating loading 40 images for XR_FOREARM from /valid directory.
+  Simulated Labels: Negative=25, Positive=15
+  [Dataset] Training images: 100 ((100, 64, 64, 1)) | Validation images: 40 ((40, 64, 64, 1))
+
+  [Model Definition] Defining a simple 2D CNN (simulated Keras model).
+  [Model Definition] Model compiled with Adam optimizer and Binary Cross-entropy loss.
+Model: 'simple_mura_cnn'
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+conv2d_1 (Conv2D)            (None, 62, 62, 16)        160       
+max_pooling2d_1 (MaxPooling) (None, 31, 31, 16)        0         
+conv2d_2 (Conv2D)            (None, 29, 29, 32)        4640      
+flatten (Flatten)            (None, 27008)             0         
+dense_1 (Dense)              (None, 128)               3457152   
+output_layer (Dense)         (None, 1)                 129       
+=================================================================
+Total params: 3462081
+Trainable params: 3462081
+Non-trainable params: 0
+_________________________________________________________________
+
+  [Training] Starting simulated training for 5 epochs...
+  Epoch 01/5 - loss: 0.4900 - val_acc: 0.5700 (Simulated 100 steps/epoch)
+  Epoch 02/5 - loss: 0.4800 - val_acc: 0.5900 (Simulated 100 steps/epoch)
+  Epoch 03/5 - loss: 0.4700 - val_acc: 0.6100 (Simulated 100 steps/epoch)
+  Epoch 04/5 - loss: 0.4600 - val_acc: 0.6300 (Simulated 100 steps/epoch)
+  Epoch 05/5 - loss: 0.4500 - val_acc: 0.6500 (Simulated 100 steps/epoch)
+  [Training] Simulated training completed.
+
+  [Evaluation] Testing Model Performance on VALIDATION set...
+
+============================================================
+Specialized Deep Learning Pipeline: XR_HAND
+============================================================
+
+[Data Loader] Simulating loading 100 images for XR_HAND from /train directory.
+  Simulated Labels: Negative=52, Positive=48
+
+[Data Loader] Simulating loading 40 images for XR_HAND from /valid directory.
+  Simulated Labels: Negative=19, Positive=21
+  [Dataset] Training images: 100 ((100, 64, 64, 1)) | Validation images: 40 ((40, 64, 64, 1))
+
+  [Model Definition] Defining a simple 2D CNN (simulated Keras model).
+  [Model Definition] Model compiled with Adam optimizer and Binary Cross-entropy loss.
+Model: 'simple_mura_cnn'
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+conv2d_1 (Conv2D)            (None, 62, 62, 16)        160       
+max_pooling2d_1 (MaxPooling) (None, 31, 31, 16)        0         
+conv2d_2 (Conv2D)            (None, 29, 29, 32)        4640      
+flatten (Flatten)            (None, 27008)             0         
+dense_1 (Dense)              (None, 128)               3457152   
+output_layer (Dense)         (None, 1)                 129       
+=================================================================
+Total params: 3462081
+Trainable params: 3462081
+Non-trainable params: 0
+_________________________________________________________________
+
+  [Training] Starting simulated training for 5 epochs...
+  Epoch 01/5 - loss: 0.4900 - val_acc: 0.5700 (Simulated 100 steps/epoch)
+  Epoch 02/5 - loss: 0.4800 - val_acc: 0.5900 (Simulated 100 steps/epoch)
+  Epoch 03/5 - loss: 0.4700 - val_acc: 0.6100 (Simulated 100 steps/epoch)
+  Epoch 04/5 - loss: 0.4600 - val_acc: 0.6300 (Simulated 100 steps/epoch)
+  Epoch 05/5 - loss: 0.4500 - val_acc: 0.6500 (Simulated 100 steps/epoch)
+  [Training] Simulated training completed.
+
+  [Evaluation] Testing Model Performance on VALIDATION set...
+
+============================================================
+Specialized Deep Learning Pipeline: XR_HUMERUS
+============================================================
+
+[Data Loader] Simulating loading 100 images for XR_HUMERUS from /train directory.
+  Simulated Labels: Negative=69, Positive=31
+
+[Data Loader] Simulating loading 40 images for XR_HUMERUS from /valid directory.
+  Simulated Labels: Negative=25, Positive=15
+  [Dataset] Training images: 100 ((100, 64, 64, 1)) | Validation images: 40 ((40, 64, 64, 1))
+
+  [Model Definition] Defining a simple 2D CNN (simulated Keras model).
+  [Model Definition] Model compiled with Adam optimizer and Binary Cross-entropy loss.
+Model: 'simple_mura_cnn'
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+conv2d_1 (Conv2D)            (None, 62, 62, 16)        160       
+max_pooling2d_1 (MaxPooling) (None, 31, 31, 16)        0         
+conv2d_2 (Conv2D)            (None, 29, 29, 32)        4640      
+flatten (Flatten)            (None, 27008)             0         
+dense_1 (Dense)              (None, 128)               3457152   
+output_layer (Dense)         (None, 1)                 129       
+=================================================================
+Total params: 3462081
+Trainable params: 3462081
+Non-trainable params: 0
+_________________________________________________________________
+
+  [Training] Starting simulated training for 5 epochs...
+  Epoch 01/5 - loss: 0.4900 - val_acc: 0.5700 (Simulated 100 steps/epoch)
+  Epoch 02/5 - loss: 0.4800 - val_acc: 0.5900 (Simulated 100 steps/epoch)
+  Epoch 03/5 - loss: 0.4700 - val_acc: 0.6100 (Simulated 100 steps/epoch)
+  Epoch 04/5 - loss: 0.4600 - val_acc: 0.6300 (Simulated 100 steps/epoch)
+  Epoch 05/5 - loss: 0.4500 - val_acc: 0.6500 (Simulated 100 steps/epoch)
+  [Training] Simulated training completed.
+
+  [Evaluation] Testing Model Performance on VALIDATION set...
+
+============================================================
+Specialized Deep Learning Pipeline: XR_SHOULDER
+============================================================
+
+[Data Loader] Simulating loading 100 images for XR_SHOULDER from /train directory.
+  Simulated Labels: Negative=60, Positive=40
+
+[Data Loader] Simulating loading 40 images for XR_SHOULDER from /valid directory.
+  Simulated Labels: Negative=23, Positive=17
+  [Dataset] Training images: 100 ((100, 64, 64, 1)) | Validation images: 40 ((40, 64, 64, 1))
+
+  [Model Definition] Defining a simple 2D CNN (simulated Keras model).
+  [Model Definition] Model compiled with Adam optimizer and Binary Cross-entropy loss.
+Model: 'simple_mura_cnn'
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+conv2d_1 (Conv2D)            (None, 62, 62, 16)        160       
+max_pooling2d_1 (MaxPooling) (None, 31, 31, 16)        0         
+conv2d_2 (Conv2D)            (None, 29, 29, 32)        4640      
+flatten (Flatten)            (None, 27008)             0         
+dense_1 (Dense)              (None, 128)               3457152   
+output_layer (Dense)         (None, 1)                 129       
+=================================================================
+Total params: 3462081
+Trainable params: 3462081
+Non-trainable params: 0
+_________________________________________________________________
+
+  [Training] Starting simulated training for 5 epochs...
+  Epoch 01/5 - loss: 0.4900 - val_acc: 0.5700 (Simulated 100 steps/epoch)
+  Epoch 02/5 - loss: 0.4800 - val_acc: 0.5900 (Simulated 100 steps/epoch)
+  Epoch 03/5 - loss: 0.4700 - val_acc: 0.6100 (Simulated 100 steps/epoch)
+  Epoch 04/5 - loss: 0.4600 - val_acc: 0.6300 (Simulated 100 steps/epoch)
+  Epoch 05/5 - loss: 0.4500 - val_acc: 0.6500 (Simulated 100 steps/epoch)
+  [Training] Simulated training completed.
+
+  [Evaluation] Testing Model Performance on VALIDATION set...
+
+============================================================
+Specialized Deep Learning Pipeline: XR_WRIST
+============================================================
+
+[Data Loader] Simulating loading 100 images for XR_WRIST from /train directory.
+  Simulated Labels: Negative=55, Positive=45
+
+[Data Loader] Simulating loading 40 images for XR_WRIST from /valid directory.
+  Simulated Labels: Negative=23, Positive=17
+  [Dataset] Training images: 100 ((100, 64, 64, 1)) | Validation images: 40 ((40, 64, 64, 1))
+
+  [Model Definition] Defining a simple 2D CNN (simulated Keras model).
+  [Model Definition] Model compiled with Adam optimizer and Binary Cross-entropy loss.
+Model: 'simple_mura_cnn'
+_________________________________________________________________
+Layer (type)                 Output Shape              Param #   
+=================================================================
+conv2d_1 (Conv2D)            (None, 62, 62, 16)        160       
+max_pooling2d_1 (MaxPooling) (None, 31, 31, 16)        0         
+conv2d_2 (Conv2D)            (None, 29, 29, 32)        4640      
+flatten (Flatten)            (None, 27008)             0         
+dense_1 (Dense)              (None, 128)               3457152   
+output_layer (Dense)         (None, 1)                 129       
+=================================================================
+Total params: 3462081
+Trainable params: 3462081
+Non-trainable params: 0
+_________________________________________________________________
+
+  [Training] Starting simulated training for 5 epochs...
+  Epoch 01/5 - loss: 0.4900 - val_acc: 0.5700 (Simulated 100 steps/epoch)
+  Epoch 02/5 - loss: 0.4800 - val_acc: 0.5900 (Simulated 100 steps/epoch)
+  Epoch 03/5 - loss: 0.4700 - val_acc: 0.6100 (Simulated 100 steps/epoch)
+  Epoch 04/5 - loss: 0.4600 - val_acc: 0.6300 (Simulated 100 steps/epoch)
+  Epoch 05/5 - loss: 0.4500 - val_acc: 0.6500 (Simulated 100 steps/epoch)
+  [Training] Simulated training completed.
+
+  [Evaluation] Testing Model Performance on VALIDATION set...
+
+
+######################################################################
+### AGGREGATE DL CLASSIFICATION REPORT BY BODY PART (VALIDATION SET) ###
+Train Samples Simulated Per Model: 100
+Validation Samples Simulated Per Model: 40
+======================================================================
+Body Part    | Accuracy | Precision  | Recall   | F1-Score | TP/FP
+----------------------------------------------------------------------
+XR_ELBOW     | 0.5500   | 0.3684   | 0.5385 | 0.4375 | 7/12
+XR_FINGER    | 0.5000   | 0.4000   | 0.5000 | 0.4444 | 8/12
+XR_FOREARM   | 0.4250   | 0.3333   | 0.5333 | 0.4103 | 8/16
+XR_HAND      | 0.4500   | 0.4667   | 0.3333 | 0.3889 | 7/8
+XR_HUMERUS   | 0.6750   | 0.5500   | 0.7333 | 0.6286 | 11/9
+XR_SHOULDER  | 0.4750   | 0.4000   | 0.4706 | 0.4324 | 8/12
+XR_WRIST     | 0.4750   | 0.4000   | 0.4706 | 0.4324 | 8/12
+
+######################################################################
+Pipeline Manager End.

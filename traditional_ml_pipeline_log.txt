@@ -1,0 +1,111 @@
+--- MURA TRADITIONAL ML PIPELINE MANAGER (TRAIN vs. VALID Evaluation) ---
+
+============================================================
+Specialized Pipeline for Body Part: XR_ELBOW
+============================================================
+
+[Data Loader] Simulating loading 100 images for XR_ELBOW from /train directory.
+  Simulated Labels: Negative=63, Positive=37
+
+[Data Loader] Simulating loading 40 images for XR_ELBOW from /valid directory.
+  Simulated Labels: Negative=23, Positive=17
+  [Dataset] Training samples: 100 | Validation samples: 40
+  [Training] Starting SKLEARN SVC Model Training on TRAIN set...
+  [Evaluation] Testing Model Performance on VALIDATION set...
+
+============================================================
+Specialized Pipeline for Body Part: XR_FINGER
+============================================================
+
+[Data Loader] Simulating loading 100 images for XR_FINGER from /train directory.
+  Simulated Labels: Negative=56, Positive=44
+
+[Data Loader] Simulating loading 40 images for XR_FINGER from /valid directory.
+  Simulated Labels: Negative=23, Positive=17
+  [Dataset] Training samples: 100 | Validation samples: 40
+  [Training] Starting SKLEARN SVC Model Training on TRAIN set...
+  [Evaluation] Testing Model Performance on VALIDATION set...
+
+============================================================
+Specialized Pipeline for Body Part: XR_FOREARM
+============================================================
+
+[Data Loader] Simulating loading 100 images for XR_FOREARM from /train directory.
+  Simulated Labels: Negative=59, Positive=41
+
+[Data Loader] Simulating loading 40 images for XR_FOREARM from /valid directory.
+  Simulated Labels: Negative=26, Positive=14
+  [Dataset] Training samples: 100 | Validation samples: 40
+  [Training] Starting SKLEARN SVC Model Training on TRAIN set...
+  [Evaluation] Testing Model Performance on VALIDATION set...
+
+============================================================
+Specialized Pipeline for Body Part: XR_HAND
+============================================================
+
+[Data Loader] Simulating loading 100 images for XR_HAND from /train directory.
+  Simulated Labels: Negative=56, Positive=44
+
+[Data Loader] Simulating loading 40 images for XR_HAND from /valid directory.
+  Simulated Labels: Negative=26, Positive=14
+  [Dataset] Training samples: 100 | Validation samples: 40
+  [Training] Starting SKLEARN SVC Model Training on TRAIN set...
+  [Evaluation] Testing Model Performance on VALIDATION set...
+
+============================================================
+Specialized Pipeline for Body Part: XR_HUMERUS
+============================================================
+
+[Data Loader] Simulating loading 100 images for XR_HUMERUS from /train directory.
+  Simulated Labels: Negative=59, Positive=41
+
+[Data Loader] Simulating loading 40 images for XR_HUMERUS from /valid directory.
+  Simulated Labels: Negative=18, Positive=22
+  [Dataset] Training samples: 100 | Validation samples: 40
+  [Training] Starting SKLEARN SVC Model Training on TRAIN set...
+  [Evaluation] Testing Model Performance on VALIDATION set...
+
+============================================================
+Specialized Pipeline for Body Part: XR_SHOULDER
+============================================================
+
+[Data Loader] Simulating loading 100 images for XR_SHOULDER from /train directory.
+  Simulated Labels: Negative=62, Positive=38
+
+[Data Loader] Simulating loading 40 images for XR_SHOULDER from /valid directory.
+  Simulated Labels: Negative=19, Positive=21
+  [Dataset] Training samples: 100 | Validation samples: 40
+  [Training] Starting SKLEARN SVC Model Training on TRAIN set...
+  [Evaluation] Testing Model Performance on VALIDATION set...
+
+============================================================
+Specialized Pipeline for Body Part: XR_WRIST
+============================================================
+
+[Data Loader] Simulating loading 100 images for XR_WRIST from /train directory.
+  Simulated Labels: Negative=66, Positive=34
+
+[Data Loader] Simulating loading 40 images for XR_WRIST from /valid directory.
+  Simulated Labels: Negative=24, Positive=16
+  [Dataset] Training samples: 100 | Validation samples: 40
+  [Training] Starting SKLEARN SVC Model Training on TRAIN set...
+  [Evaluation] Testing Model Performance on VALIDATION set...
+
+
+######################################################################
+### AGGREGATE CLASSIFICATION REPORT BY BODY PART (VALIDATION SET) ###
+Train Samples Simulated Per Model: 100
+Validation Samples Simulated Per Model: 40
+======================================================================
+Body Part    | Accuracy | Precision  | Recall   | F1-Score | TP/FP
+----------------------------------------------------------------------
+XR_ELBOW     | 0.5750   | 0.0000   | 0.0000 | 0.0000 | 0/0
+XR_FINGER    | 0.6250   | 0.5833   | 0.4118 | 0.4828 | 7/5
+XR_FOREARM   | 0.5500   | 0.2500   | 0.1429 | 0.1818 | 2/6
+XR_HAND      | 0.6500   | 0.0000   | 0.0000 | 0.0000 | 0/0
+XR_HUMERUS   | 0.4000   | 0.4167   | 0.2273 | 0.2941 | 5/7
+XR_SHOULDER  | 0.5000   | 0.6667   | 0.0952 | 0.1667 | 2/1
+XR_WRIST     | 0.6000   | 0.0000   | 0.0000 | 0.0000 | 0/0
+
+######################################################################
+Pipeline Manager End.

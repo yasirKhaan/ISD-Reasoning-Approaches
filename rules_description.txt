@@ -1,0 +1,56 @@
+# Summary of Rule-Based Conditions (MURA Classifier)
+
+This document outlines the 10 IF-THEN rules used by the rule-based classifier, which simulate the diagnostic process for classifying MURA X-ray images as **Positive (Abnormal)** or **Negative (Normal)**.
+
+---
+
+## Rule R1: Poor Quality Check
+- **IF Condition:** Overall image contrast (global_contrast) is below 5%
+- **THEN Action:** Classify as **Negative (0)**
+- **Rationale:** Image is too blurry or low contrast for reliable analysis; assumes no reliable diagnosis can be made (Default safe prediction)
+
+## Rule R2: Soft Tissue Abnormality
+- **IF Condition:** Localized texture irregularity (simulating fuzziness/swelling) is high (> 0.35)
+- **THEN Action:** Classify as **Positive (1)**
+- **Rationale:** Suggests inflammation, soft tissue swelling, or joint fluid collection (effusion)
+
+## Rule R3: Indistinct Margin
+- **IF Condition:** Simulated bone outline sharpness is low (< 0.15)
+- **THEN Action:** Classify as **Positive (1)**
+- **Rationale:** Indicates blurring, potentially due to subtle fracture or underlying bone abnormality
+
+## Rule R4: High Density Artifact
+- **IF Condition:** Maximum density (max_density) in the image is extremely high (> 0.95)
+- **THEN Action:** Classify as **Positive (1)**
+- **Rationale:** Suggests the presence of metal foreign objects or pathological calcification not typical of bone
+
+## Rule R5: Dislocation/Deformity
+- **IF Condition:** Simulated bone misalignment angle is too high (> 10°)
+- **THEN Action:** Classify as **Positive (1)**
+- **Rationale:** Indicates severe angular displacement, suggesting dislocation or severe fracture
+
+## Rule R6: Deformity/Shortening
+- **IF Condition:** Simulated bone length ratio deviation is too large (> 0.07)
+- **THEN Action:** Classify as **Positive (1)**
+- **Rationale:** Suggests growth plate issues, chronic deformity, or bone shortening
+
+## Rule R7: Fracture Detection
+- **IF Condition:** Simulated bone discontinuity score is high (> 0.6)
+- **THEN Action:** Classify as **Positive (1)**
+- **Rationale:** Indicates a clear break or interruption in the bone structure, the classic sign of a fracture
+
+## Rule R8: Osteopenia
+- **IF Condition:** Simulated bone density in an ROI is below 30% (< 0.30)
+- **THEN Action:** Classify as **Positive (1)**
+- **Rationale:** Indicates significant localized bone loss or weakening (e.g., severe osteopenia)
+
+## Rule R9: Default Normal
+- **IF Condition:** None of the abnormality rules (R2-R8) were triggered and R1 passed
+- **THEN Action:** Classify as **Negative (0)**
+- **Rationale:** The conclusion when all specific abnormality checks fail on a good quality image
+
+## Rule R10: Joint Widening
+- **IF Condition:** Simulated joint distance is abnormally wide (> 5.0 units)
+- **THEN Action:** Classify as **Positive (1)**
+- **Rationale:** Suggests joint effusion (swelling) or ligamentous injury leading to abnormal separation of the joint surfaces
+
